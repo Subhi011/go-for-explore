@@ -1,20 +1,27 @@
 {
-  "name": "go4explore",
-  "version": "0.1.0",
+  "name": "go4explore-next",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "next start"
   },
   "dependencies": {
-    "react": "19.2.0",
-    "react-dom": "19.2.0",
-    "next": "16.0.1"
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.13.1",
+    "next": "15.0.0",
+    "owl.carousel": "^2.3.4",
+    "react": "18.3.0",
+    "react-dom": "18.3.0",
+    "react-slick": "^0.31.0",
+    "slick-carousel": "^1.8.1",
+    "swiper": "^12.0.3"
   },
   "devDependencies": {
-    "eslint": "^9",
-    "eslint-config-next": "16.0.1"
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5"
   }
 }
