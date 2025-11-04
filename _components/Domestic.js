@@ -1,5 +1,6 @@
 "use client";
 import React, { useRef } from "react";
+import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import "swiper/css";
@@ -20,15 +21,15 @@ const Domestic = () => {
       { img2: "/assets/img/domestic/5.webp", title2: "Kashmir" },
     ],
     [
-      { img1: "/assets/img/domestic/3.webp", title1: "Rajasthan" },
-      { img2: "/assets/img/domestic/6.webp", title2: "Kashmir" },
+      { img1: "/assets/img/domestic/3.webp", title1: "Kerala" },
+      { img2: "/assets/img/domestic/6.webp", title2: "Goa" },
     ],
     [
       { img1: "/assets/img/domestic/1.webp", title1: "Phuket" },
       { img2: "/assets/img/domestic/2.webp", title2: "Europe" },
     ],
     [
-      { img1: "/assets/img/domestic/3.webp", title1: "KazakhstanBali" },
+      { img1: "/assets/img/domestic/3.webp", title1: "Kazakhstan" },
       { img2: "/assets/img/domestic/4.webp", title2: "Vietnam" },
     ],
     [
@@ -41,6 +42,7 @@ const Domestic = () => {
     <section className="domestic pb-1">
       <div className="container">
         <div className="div-border">
+          {/* Header Row */}
           <div className="row d-flex justify-content-between">
             <div className="col-lg-4 col-md-4 col-12">
               <div className="sec-title">
@@ -61,18 +63,32 @@ const Domestic = () => {
             </div>
           </div>
 
+          {/* Slider Section */}
           <div className="row mt-5">
-            <div className="col-lg-3 col-md-3 col-0">
-              <div className="inter-bg">
-                <img src="/assets/img/domestic/bg.webp" alt="Domestic Escapes" />
+            {/* Left Background Image */}
+            <div className="col-lg-3 col-md-3 d-none d-md-block">
+              <div className="inter-bg position-relative w-100 h-100" style={{ minHeight: "500px" }}>
+                <Image
+                  src="/assets/img/domestic/bg.webp"
+                  alt="Domestic Escapes"
+                  fill
+                  className="object-cover rounded"
+                  sizes="(max-width: 768px) 100vw, 400px"
+                />
               </div>
             </div>
 
+            {/* Swiper Section */}
             <div className="col-lg-9 col-md-9 col-12">
               <Swiper
                 modules={[Navigation]}
                 spaceBetween={20}
                 slidesPerView={3}
+                breakpoints={{
+                  0: { slidesPerView: 1 },
+                  768: { slidesPerView: 2 },
+                  1024: { slidesPerView: 3 },
+                }}
                 navigation={{
                   prevEl: prevRef.current,
                   nextEl: nextRef.current,
@@ -88,29 +104,43 @@ const Domestic = () => {
                 {slides.map((slide, i) => (
                   <SwiperSlide key={i}>
                     <div className="d-flex flex-column gap-4">
-                      <div className="inter-div">
-                        <div className="inter-pic">
-                          <img src={slide[0].img1} alt={slide[0].title1} />
+                      {/* First Card */}
+                      <div className="inter-div position-relative overflow-hidden rounded shadow-sm">
+                        <div className="inter-pic position-relative w-100" style={{ height: "250px" }}>
+                          <Image
+                            src={slide[0].img1}
+                            alt={slide[0].title1}
+                            fill
+                            className="object-cover"
+                            sizes="(max-width: 768px) 100vw, 400px"
+                          />
                         </div>
-                        <div className="inter-text">
+                        <div className="inter-text p-3 text-center">
                           <h5>{slide[0].title1}</h5>
                           <p>Starting From ₹ 20,000</p>
                         </div>
-                        <div className="inter-icon">
-                          <i className="bi bi-arrow-right-short"></i>
+                        <div className="inter-icon position-absolute top-5 end-1 p-12">
+                          <i className="bi bi-arrow-right-short fs-3"></i>
                         </div>
                       </div>
 
-                      <div className="inter-div">
-                        <div className="inter-pic">
-                          <img src={slide[0].img2} alt={slide[0].title2} />
+                      {/* Second Card */}
+                      <div className="inter-div position-relative overflow-hidden rounded shadow-sm">
+                        <div className="inter-pic position-relative w-100" style={{ height: "250px" }}>
+                          <Image
+                            src={slide[1].img2}
+                            alt={slide[1].title2}
+                            fill
+                            className="object-cover"
+                            sizes="(max-width: 768px) 100vw, 400px"
+                          />
                         </div>
-                        <div className="inter-text">
-                          <h5>{slide[0].title2}</h5>
+                        <div className="inter-text p-3 text-center">
+                          <h5>{slide[1].title2}</h5>
                           <p>Starting From ₹ 20,000</p>
                         </div>
-                        <div className="inter-icon">
-                          <i className="bi bi-arrow-right-short"></i>
+                        <div className="inter-icon position-absolute top-0 end-0 p-2">
+                          <i className="bi bi-arrow-right-short fs-3"></i>
                         </div>
                       </div>
                     </div>

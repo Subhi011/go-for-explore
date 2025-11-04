@@ -35,7 +35,7 @@ const Footer = () => {
               </ul>
             </div>
 
-            <div className="footer-links mt-5">
+            <div className="footer-links mt-4">
               <h4>Backpacking Trips</h4>
               <ul>
                 <li><a href="#">Spiti Valley</a></li>
@@ -60,7 +60,7 @@ const Footer = () => {
               </ul>
             </div>
 
-            <div className="footer-links mt-5">
+            <div className="footer-links mt-4">
               <h4>Domestic</h4>
               <ul>
                 <li><a href="#">Himachal</a></li>
@@ -83,7 +83,7 @@ const Footer = () => {
               </ul>
             </div>
 
-            <div className="footer-links mt-5">
+            <div className="footer-links mt-4">
               <h4>Our Presence</h4>
               <ul className="footer-address">
                 <li>
@@ -101,14 +101,14 @@ const Footer = () => {
           {/* Copyright & Social */}
           <div className="col-md-12 footer-copyright col-11">
             <div className="row align-items-center">
-              <div className="col-md-2 col-12 text-center text-md-start mb-3 mb-md-0">
+              <div className="col-md-2 col-12 text-center text-md-start mb-2 mb-md-0">
                 <a href="#" className="footer-logo">
                   <img src="/assets/img/footer-logo.webp" alt="Go4Explore logo" />
                 </a>
               </div>
 
               <div className="col-md-8 text-center">
-                <a href="#" className="payment d-inline-block mb-2">
+                <a href="#" className="payment d-inline-block mb-1">
                   <img src="/assets/img/payment.webp" alt="Go4Explore payment" />
                 </a>
                 <p>2017-2025 Go4Explore Community Private Limited. All Rights Reserved.</p>
@@ -117,16 +117,16 @@ const Footer = () => {
               <div className="col-md-2 d-flex justify-content-center justify-content-md-end">
                 <div className="social-grup d-flex gap-2">
                   <a href="#" className="footer-social">
-                    <img src="/assets/img/social/1.webp" alt="Go4Explore social" />
+                    <img src="/assets/img/social/1.webp" alt="social icon" />
                   </a>
                   <a href="#" className="footer-social">
-                    <img src="/assets/img/social/2.webp" alt="Go4Explore social" />
+                    <img src="/assets/img/social/2.webp" alt="social icon" />
                   </a>
                   <a href="#" className="footer-social">
-                    <img src="/assets/img/social/3.webp" alt="Go4Explore social" />
+                    <img src="/assets/img/social/3.webp" alt="social icon" />
                   </a>
                   <a href="#" className="footer-social">
-                    <img src="/assets/img/social/4.webp" alt="Go4Explore social" />
+                    <img src="/assets/img/social/4.webp" alt="social icon" />
                   </a>
                 </div>
               </div>
@@ -140,7 +140,7 @@ const Footer = () => {
         .footer {
           background: #ffffff;
           color: #333;
-          padding: 60px 0 20px;
+          padding: 40px 0 10px;
           font-size: 15px;
           line-height: 1.7;
           border-top: 1px solid #e5e5e5;
@@ -149,7 +149,7 @@ const Footer = () => {
           font-size: 17px;
           font-weight: 600;
           color: #222;
-          margin-bottom: 15px;
+          margin-bottom: 12px;
           text-transform: capitalize;
         }
         .footer-links ul {
@@ -158,7 +158,7 @@ const Footer = () => {
           margin: 0;
         }
         .footer-links ul li {
-          margin-bottom: 8px;
+          margin-bottom: 6px;
         }
         .footer-links ul li a {
           color: #555;
@@ -169,18 +169,18 @@ const Footer = () => {
           color: #007bff;
         }
         .footer-address p {
-          margin: 0 0 5px;
+          margin: 0 0 4px;
           color: #666;
           font-size: 14px;
         }
         .footer-logo img,
         .payment img {
-          max-width: 100%;
+          max-width: 60%;
           height: auto;
         }
         .social-grup img {
-          width: 32px;
-          height: 32px;
+          width: 30px;
+          height: 30px;
           border-radius: 50%;
           transition: all 0.3s ease;
         }
@@ -189,18 +189,21 @@ const Footer = () => {
         }
         .footer-copyright {
           border-top: 1px solid #ddd;
-          padding-top: 20px;
-          margin-top: 40px;
+          padding-top: 10px;
+          margin-top: 25px;
         }
         .footer-copyright p {
           color: #666;
-          margin-top: 10px;
-          font-size: 14px;
+          margin-top: 6px;
+          font-size: 13.5px;
         }
 
         @media (max-width: 768px) {
           .footer-links {
-            margin-bottom: 30px;
+            margin-bottom: 25px;
+          }
+          .footer {
+            padding: 35px 0 10px;
           }
         }
       `}</style>

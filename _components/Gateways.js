@@ -1,5 +1,6 @@
 "use client";
 import React, { useRef } from "react";
+import Image from "next/image";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import "swiper/css";
@@ -10,38 +11,11 @@ const Gateways = () => {
   const prevRef = useRef(null);
   const nextRef = useRef(null);
 
-  // Same data you had before
-  const slides = [
-    [
-      { img: "/assets/img/international/1.webp", title: "Thailand", price: "₹ 20,000" },
-      { img: "/assets/img/international/2.webp", title: "Europe", price: "₹ 20,000" },
-    ],
-    [
-      { img: "/assets/img/international/3.webp", title: "Kazakhstan", price: "₹ 20,000" },
-      { img: "/assets/img/international/4.webp", title: "Vietnam", price: "₹ 20,000" },
-    ],
-    [
-      { img: "/assets/img/international/5.webp", title: "Bali", price: "₹ 20,000" },
-      { img: "/assets/img/international/6.webp", title: "Dubai", price: "₹ 20,000" },
-    ],
-    [
-      { img: "/assets/img/international/1.webp", title: "Phuket", price: "₹ 20,000" },
-      { img: "/assets/img/international/2.webp", title: "Europe", price: "₹ 20,000" },
-    ],
-    [
-      { img: "/assets/img/international/3.webp", title: "KazakhstanBali", price: "₹ 20,000" },
-      { img: "/assets/img/international/4.webp", title: "Vietnam", price: "₹ 20,000" },
-    ],
-    [
-      { img: "/assets/img/international/5.webp", title: "Bali", price: "₹ 20,000" },
-      { img: "/assets/img/international/6.webp", title: "Dubai", price: "₹ 20,000" },
-    ],
-  ];
-
   return (
     <section className="international p-1">
       <div className="container">
         <div className="div-border">
+          {/* Header Row */}
           <div className="row d-flex justify-content-between">
             <div className="col-lg-4 col-md-4 col-12">
               <div className="sec-title">
@@ -62,10 +36,17 @@ const Gateways = () => {
             </div>
           </div>
 
+          {/* Slider Row */}
           <div className="row">
             <div className="col-lg-3 col-md-3 col-0">
               <div className="inter-bg">
-                <img src="/assets/img/international/bg.webp" alt="" />
+                <Image
+                  src="/assets/img/international/bg.webp"
+                  alt="International Background"
+                  width={400}
+                  height={500}
+                  className="w-100 h-auto"
+                />
               </div>
             </div>
 
@@ -82,26 +63,134 @@ const Gateways = () => {
                 navigation={{ prevEl: prevRef.current, nextEl: nextRef.current }}
                 className="inter-slider"
               >
-                {slides.map((pair, index) => (
-                  <SwiperSlide key={index}>
-                    <div className="d-flex flex-column gap-4">
-                      {pair.map((item, i) => (
-                        <div className="inter-div" key={i}>
-                          <div className="inter-pic">
-                            <img src={item.img} alt={item.title} />
-                          </div>
-                          <div className="inter-text">
-                            <h5>{item.title}</h5>
-                            <p>Starting From {item.price}</p>
-                          </div>
-                          <div className="inter-icon">
-                            <i className="bi bi-arrow-right-short"></i>
-                          </div>
-                        </div>
-                      ))}
+                {/* Slide 1 */}
+                <SwiperSlide>
+                  <div className="d-flex flex-column gap-4">
+                    <div className="inter-div">
+                      <div className="inter-pic">
+                        <Image
+                          src="/assets/img/international/1.webp"
+                          alt="Thailand"
+                          width={400}
+                          height={300}
+                          className="w-100 h-auto"
+                        />
+                      </div>
+                      <div className="inter-text">
+                        <h5>Thailand</h5>
+                        <p>Starting From ₹ 20,000</p>
+                      </div>
+                      <div className="inter-icon">
+                        <i className="bi bi-arrow-right-short"></i>
+                      </div>
                     </div>
-                  </SwiperSlide>
-                ))}
+
+                    <div className="inter-div">
+                      <div className="inter-pic">
+                        <Image
+                          src="/assets/img/international/2.webp"
+                          alt="Europe"
+                          width={400}
+                          height={300}
+                          className="w-100 h-auto"
+                        />
+                      </div>
+                      <div className="inter-text">
+                        <h5>Europe</h5>
+                        <p>Starting From ₹ 20,000</p>
+                      </div>
+                      <div className="inter-icon">
+                        <i className="bi bi-arrow-right-short"></i>
+                      </div>
+                    </div>
+                  </div>
+                </SwiperSlide>
+
+                {/* Slide 2 */}
+                <SwiperSlide>
+                  <div className="d-flex flex-column gap-4">
+                    <div className="inter-div">
+                      <div className="inter-pic">
+                        <Image
+                          src="/assets/img/international/3.webp"
+                          alt="Kazakhstan"
+                          width={400}
+                          height={300}
+                          className="w-100 h-auto"
+                        />
+                      </div>
+                      <div className="inter-text">
+                        <h5>Kazakhstan</h5>
+                        <p>Starting From ₹ 20,000</p>
+                      </div>
+                      <div className="inter-icon">
+                        <i className="bi bi-arrow-right-short"></i>
+                      </div>
+                    </div>
+
+                    <div className="inter-div">
+                      <div className="inter-pic">
+                        <Image
+                          src="/assets/img/international/4.webp"
+                          alt="Vietnam"
+                          width={400}
+                          height={300}
+                          className="w-100 h-auto"
+                        />
+                      </div>
+                      <div className="inter-text">
+                        <h5>Vietnam</h5>
+                        <p>Starting From ₹ 20,000</p>
+                      </div>
+                      <div className="inter-icon">
+                        <i className="bi bi-arrow-right-short"></i>
+                      </div>
+                    </div>
+                  </div>
+                </SwiperSlide>
+
+                {/* Slide 3 */}
+                <SwiperSlide>
+                  <div className="d-flex flex-column gap-4">
+                    <div className="inter-div">
+                      <div className="inter-pic">
+                        <Image
+                          src="/assets/img/international/5.webp"
+                          alt="Bali"
+                          width={400}
+                          height={300}
+                          className="w-100 h-auto"
+                        />
+                      </div>
+                      <div className="inter-text">
+                        <h5>Bali</h5>
+                        <p>Starting From ₹ 20,000</p>
+                      </div>
+                      <div className="inter-icon">
+                        <i className="bi bi-arrow-right-short"></i>
+                      </div>
+                    </div>
+
+                    <div className="inter-div">
+                      <div className="inter-pic">
+                        <Image
+                          src="/assets/img/international/6.webp"
+                          alt="Dubai"
+                          width={400}
+                          height={300}
+                          className="w-100 h-auto"
+                        />
+                      </div>
+                      <div className="inter-text">
+                        <h5>Dubai</h5>
+                        <p>Starting From ₹ 20,000</p>
+                      </div>
+                      <div className="inter-icon">
+                        <i className="bi bi-arrow-right-short"></i>
+                      </div>
+                    </div>
+                  </div>
+                </SwiperSlide>
               </Swiper>
             </div>
           </div>
